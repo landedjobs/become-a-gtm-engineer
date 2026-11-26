@@ -53,6 +53,13 @@
 - 📰 [The GTM Engineer by Clay: How to hire a GTM engineer](https://thegtme.com/p/how-to-hire-a-go-to-market-engineer) — **newsletter · 10 Nov 2026.** Clay's own hiring process, first-person.
 - 🎓 [Clay University: GTM Engineering](https://clay.com/university) — **courses · checked 17 Nov 2026.** The workflows hiring managers expect you to know.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [Skills check →](../skills-check.md) — 86 tiered, topic-grouped questions to test your GTM engineering readiness.

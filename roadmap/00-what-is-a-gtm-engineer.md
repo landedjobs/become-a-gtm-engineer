@@ -124,6 +124,13 @@ Clay's [hiring guide](https://www.clay.com/blog/how-to-hire-a-gtm-engineer) (Apr
 - 📰 [What is GTM Engineering: the bridge between product, sales & growth](https://www.candyboxgtm.com/blog/what-is-gtm-engineering-the-bridge-between-product-sales-growth): Candybox. Example builds on HubSpot, Salesforce, Hightouch, Gong and GPT-4.1.
 - 🎬 [All about AI and GTM at Clay, round two](https://youtube.com/watch?v=rLHGcCz0Z1U): Everett Berry, Head of GTM Engineering at Clay, with Kyle Norton (Pavilion's Topline). How Clay structures its ops and automates its own sales work.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [1 · The GTM stack, built right →](01-the-gtm-stack.md): RevOps as an operating model, CRM data modeling, dedup, and the API spine.

@@ -130,6 +130,13 @@ Anthropic's GTM team replaced a single-provider enrichment process with Clay's *
 - 📘 [n8n Docs](https://docs.n8n.io/) — fair-code, source-control-friendly iPaaS (SyncGTM #5). The best free way to practice the webhook → dedup → upsert spine.
 - 💻 [marketinguys/awesome-gtm-engineering](https://github.com/marketinguys/awesome-gtm-engineering) — **repo · 112★ · MIT/CC0.** The best taxonomy of the modern RevTech stack across 13 categories.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [2 · AI automation for GTM →](02-ai-automation-for-gtm.md) — the enrichment waterfall as a cost lever, gating AI columns, and the low-code/custom-code seam.

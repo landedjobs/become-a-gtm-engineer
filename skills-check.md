@@ -756,6 +756,13 @@ Enterprise reference architecture, tenant isolation, evals as production code, o
 > [!TIP]
 > The single thread through all 86: **lead with the revenue mechanism, grade reliability over the happy path, and choose the simplest pattern that meets the need.** If your answer names a tool before it names a funnel stage or a failure mode, it's the junior answer.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 <div align="center">

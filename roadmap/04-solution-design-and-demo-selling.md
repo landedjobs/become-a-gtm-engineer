@@ -90,6 +90,13 @@ The demo round (30–45 min) is scored on **substance over tour**: 5–7 min of 
 - 🎬 [Discovery Masterclass](https://youtube.com/watch?v=y0H6G7toc9s) — 30 Minutes to President's Club. SPIN implication questions in practice.
 - 🎬 [Power Presenting in PreSales](https://youtube.com/watch?v=431K33x7mQ4) — PreSales Collective. The demo-as-storytelling craft.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [5 · AEO / GEO / SEO for growth →](05-aeo-geo-seo-for-growth.md) — getting cited by ChatGPT, Perplexity, and Gemini.

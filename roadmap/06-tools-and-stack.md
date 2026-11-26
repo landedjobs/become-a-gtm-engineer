@@ -134,6 +134,13 @@ All quotes are from the postings linked in the table above, opened 17 Nov 2026.
 - 📘 [OpenAI API Docs](https://developers.openai.com/api/docs) — **docs.** Structured outputs (`strict:true`), tool calls, Agents SDK — the reliability primitives for the AI layer.
 - 💻 [marketinguys/awesome-gtm-engineering](https://github.com/marketinguys/awesome-gtm-engineering) — **repo · ~180★ · MIT.** The best taxonomy of the modern RevTech stack across 13 categories; use it to map each layer to real vendors.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [7 · Portfolio projects →](07-portfolio-projects.md) — ship 3–5 public repos with a revenue narrative, not one monolithic resume project.

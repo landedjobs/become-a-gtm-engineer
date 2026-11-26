@@ -139,6 +139,13 @@ No public source we opened gives a level-by-level band for senior or lead GTM en
 - **Variable pay is stated less often than base.** Scooter posts INR 5–10 lakh variable on top of base. Checkpoint GTM ties its whole range to billings and sales. BisonRS says a bonus of 10–20% of base is typical in the UK and Europe (recruiter view, Aug 2026).
 - **Medians leave variable pay out.** GTM Engineer Search excluded 91 USD pay disclosures because they were OTE or total cash. If an offer is quoted as OTE, ask for the base, the target variable and how payout is measured.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [Stage 0 · What is a GTM Engineer? →](roadmap/00-what-is-a-gtm-engineer.md) · [Live GTM Engineer job list](https://github.com/landedjobs/gtm-engineer-jobs)

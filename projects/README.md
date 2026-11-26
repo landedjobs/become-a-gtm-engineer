@@ -48,6 +48,13 @@ The build is half the signal; the *framing* is the other half.
 
 > Test yourself on the concepts behind these projects with the [86-question skills check](../skills-check.md).
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 <sub>Part of [Become a GTM Engineer](../README.md) · Maintained by [Landed](https://landed.jobs) · MIT-licensed.</sub>

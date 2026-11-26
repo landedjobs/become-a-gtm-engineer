@@ -151,6 +151,13 @@ The demo round is where most of the grading happens. The format in [Solution des
 - 📰 [GTM Engineer Interview Prep](https://www.paddockgtm.com/blog/gtm-engineer-interview-prep) · **second-hand** (PaddockGTM, Oct 2026). A recruiter's view of the system walkthrough round.
 - 📘 [Take-homes, repository tasks and work trials](https://github.com/landedjobs/awesome-ai-engineer-interview/blob/main/content/11-take-homes-and-work-trials.md) · Landed's general guide to scoping, handing in and defending a take-home.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [Paths into GTM engineering →](career-paths.md) · what carries over from your current role, and the project that closes the gap.

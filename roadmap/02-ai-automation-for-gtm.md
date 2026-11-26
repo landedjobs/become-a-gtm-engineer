@@ -80,6 +80,13 @@ Low-code (Clay, n8n, HubSpot workflows) and custom code are **complements, not r
 - 📘 [LangChain Docs](https://python.langchain.com/docs) — for the custom-code slice when you graduate a play into a real GTM RAG/agent stack.
 - 📰 [Agentic AI Frameworks — top 10 in 2026](https://www.instaclustr.com/education/agentic-ai/agentic-ai-frameworks-top-10-options-in-2026/) — LangGraph/CrewAI/AutoGen picks, with the tradeoffs.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [3 · Customer-facing AI prototypes →](03-customer-facing-ai-prototypes.md) — build a convincing, grounded LLM demo in an afternoon.

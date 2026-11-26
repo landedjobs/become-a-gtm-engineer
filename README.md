@@ -20,11 +20,18 @@
 
 </div>
 
+<!-- landed-for -->
+**For:** GTM Engineer · RevOps · Growth Engineer · SDRs and BDRs going technical · Marketing Ops · Solutions Engineer
+
 <!-- landed-apply-cta -->
 <table><tr><td>
 <b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply">Auto-apply to GTM engineer jobs that match you →</a></b><br>
 Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
 </td></tr></table>
+
+**Also in this family:** [AI engineer portfolio projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) · [AI engineer interview](https://github.com/landedjobs/awesome-ai-engineer-interview)
+
+**Hiring now:** [live GTM Engineer roles](https://github.com/landedjobs/gtm-engineer-jobs), refreshed every 2 days
 
 
 ---
@@ -33,7 +40,7 @@ A **GTM Engineer** is what a marketer, SDR, or RevOps operator becomes when the 
 
 This repo is the roadmap: **9 stages**, each a one-concept-per-file lecture pulled from senior practice, with typed, annotated, capped resource links and an 86-question self-assessment. It is an *index*: the depth lives in [`roadmap/`](roadmap/).
 
-> ⭐ **Star this repo**: it's a living, dated-2026 roadmap refreshed as the stack and the role evolve.
+> ⭐ Star it to follow the roadmap as it updates. 🍴 Fork it to track the stages you finish.
 
 ```mermaid
 flowchart LR

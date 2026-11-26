@@ -131,6 +131,13 @@ Ship **one public repo per project** plus a short **Reddit (r/gtmengineering) or
 - 📘 [Clay University](https://university.clay.com/docs) — **docs.** Waterfall + Claygent, the backbone of projects #1 and #6.
 - 📘 [n8n Docs](https://docs.n8n.io/) — **docs.** The webhook → dedup → upsert spine for project #5.
 
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=become-a-gtm-engineer&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-become-a-gtm-engineer&amp;utm_content=guide-apply-file">Auto-apply to GTM engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>
+
 ---
 
 **Next:** [8 · Learning repos & academies →](08-learning-repos-and-academies.md) — the open repos to clone (licences noted) and the free vendor academies to mine.
